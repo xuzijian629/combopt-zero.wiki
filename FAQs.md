@@ -1,3 +1,5 @@
+Please also refer to https://github.com/xuzijian629/combopt-zero/issues/2
+
 ### When I run `./t_sample.sh`, it outputs `[generator] best model not found`
 
 This is intended. Data generators load the current best model when started.
